@@ -1,0 +1,199 @@
+{
+  "story_id": "20261208T081154Z-0001",
+  "headline": "আকাশসীমায় নয়টি ড্রোন: ঢাকার দাবি, দিল্লির অস্বীকার",
+  "category": "রাজনীতি",
+  "date_bn": "৯ ডিসেম্বর ২০২৬",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "headline",
+      "narration": "নয়টি ড্রোন নিয়ে ঢাকা ও দিল্লির ভিন্ন বক্তব্য।",
+      "on_screen": null,
+      "broll_query": "cloudy sky timelapse",
+      "timeline": null,
+      "quote": null
+    },
+    {
+      "id": "what",
+      "type": "body",
+      "narration": "আইএসপিআর জানিয়েছে, সাত ডিসেম্বর সকাল থেকে দুপুর পর্যন্ত নয়টি উড্ডয়ন সদৃশ বস্তু বাংলাদেশের আকাশসীমা লঙ্ঘন করেছে। বিমানবাহিনীর রাডারে সেগুলো শনাক্ত হয়েছে বলে জানিয়েছে আইএসপিআর। তাদের অনুমান, বস্তুগুলো ভারতীয় ড্রোন। প্রতিরোধমূলক ব্যবস্থার পর সেগুলো আকাশসীমা ছেড়ে গেছে বলে জানায় সংস্থাটি।",
+      "on_screen": null,
+      "broll_query": "radar screen",
+      "timeline": null,
+      "quote": null
+    },
+    {
+      "id": "response",
+      "type": "body",
+      "narration": "পরদিন পররাষ্ট্র মন্ত্রণালয় ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব করেছে। ঢাকা ব্যাখ্যা চেয়েছে ও আনুষ্ঠানিক প্রতিবাদ জানিয়েছে। জাতিসংঘ বলেছে, প্রতিটি দেশের উচিত অন্য দেশের আকাশসীমাকে সম্মান করা।",
+      "on_screen": null,
+      "broll_query": "government building establishing shot",
+      "timeline": null,
+      "quote": null
+    },
+    {
+      "id": "quote",
+      "type": "quote",
+      "narration": "ভারত অভিযোগ অস্বীকার করেছে। মুখপাত্র রণধীর জয়সওয়াল বলেছেন, ভারতের বিমানবাহিনী ও সেনাবাহিনী কোনো ড্রোন ওড়ায়নি।",
+      "on_screen": null,
+      "broll_query": "indian flag waving",
+      "timeline": null,
+      "quote": {
+        "text": "বাংলাদেশের আকাশসীমায় যেগুলো দেখা গেছে, সেগুলো পরিযায়ী পাখি হতে পারে।",
+        "speaker": "রণধীর জয়সওয়াল",
+        "role": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র",
+        "outlet": "www.jugantor.com"
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "narration": "ঘটনা ঘটেছে সাত ও আট ডিসেম্বর।",
+      "on_screen": null,
+      "broll_query": "city skyline dusk",
+      "timeline": [
+        {
+          "time_bn": "৭ ডিসে · বিকেল ৩:২৬",
+          "text": "আইএসপিআরের বিবৃতি"
+        },
+        {
+          "time_bn": "৮ ডিসে · দুপুর ১:৫৮",
+          "text": "হাইকমিশনারকে তলব"
+        },
+        {
+          "time_bn": "৮ ডিসে · দুপুর ২:৪৮",
+          "text": "ভারতের অস্বীকার"
+        }
+      ],
+      "quote": null
+    },
+    {
+      "id": "latest",
+      "type": "body",
+      "narration": "যুগান্তরের খবর, বাংলাদেশ ভারতকে প্রমাণসহ তথ্য দিয়েছে। জাতিসংঘ সংলাপের মাধ্যমে সমাধানের আহ্বান জানিয়েছে।",
+      "on_screen": null,
+      "broll_query": "clouds over horizon",
+      "timeline": null,
+      "quote": null
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "narration": "আরও খবর জানতে চোখ রাখুন বাংলাপেপারসে।",
+      "on_screen": null,
+      "broll_query": null,
+      "timeline": null,
+      "quote": null
+    }
+  ],
+  "post_caption": "বাংলাদেশের আকাশসীমায় নয়টি ড্রোন শনাক্তের দাবি করেছে আইএসপিআর। ভারত তা অস্বীকার করেছে। কে কী বলেছে, এক নজরে।",
+  "hashtags": [
+    "#BanglaPapers",
+    "#ড্রোন",
+    "#আকাশসীমা",
+    "#আইএসপিআর",
+    "#বাংলাদেশ",
+    "#ভারত"
+  ],
+  "sources_used": [
+    "https://www.prothomalo.com/bangladesh/rpz1jfomuj",
+    "https://www.jugantor.com/national/1195998",
+    "https://www.dhakapost.com/national/503855",
+    "https://zoombangla.com/%e0%a6%86%e0%a6%95%e0%a6%be%e0%a6%b6%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%a1%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%a8/",
+    "https://rtvonline.com/international/420405",
+    "https://www.prothomalo.com/bangladesh/my0cgqu54g",
+    "https://www.jugantor.com/national-others/1196130",
+    "https://www.jugantor.com/national-others/1196184"
+  ],
+  "evidence": [
+    {
+      "sentence": "নয়টি ড্রোন নিয়ে ঢাকা ও দিল্লির ভিন্ন বক্তব্য",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/rpz1jfomuj",
+        "https://www.prothomalo.com/bangladesh/my0cgqu54g"
+      ]
+    },
+    {
+      "sentence": "আইএসপিআর জানিয়েছে, সাত ডিসেম্বর সকাল থেকে দুপুর পর্যন্ত নয়টি উড্ডয়ন সদৃশ বস্তু বাংলাদেশের আকাশসীমা লঙ্ঘন করেছে",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/rpz1jfomuj"
+      ]
+    },
+    {
+      "sentence": "বিমানবাহিনীর রাডারে সেগুলো শনাক্ত হয়েছে বলে জানিয়েছে আইএসপিআর",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/rpz1jfomuj"
+      ]
+    },
+    {
+      "sentence": "তাদের অনুমান, বস্তুগুলো ভারতীয় ড্রোন",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/rpz1jfomuj"
+      ]
+    },
+    {
+      "sentence": "প্রতিরোধমূলক ব্যবস্থার পর সেগুলো আকাশসীমা ছেড়ে গেছে বলে জানায় সংস্থাটি",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/rpz1jfomuj"
+      ]
+    },
+    {
+      "sentence": "পরদিন পররাষ্ট্র মন্ত্রণালয় ভারতের ভারপ্রাপ্ত হাইকমিশনারকে তলব করেছে",
+      "sources": [
+        "https://www.jugantor.com/national/1195998",
+        "https://www.dhakapost.com/national/503855"
+      ]
+    },
+    {
+      "sentence": "ঢাকা ব্যাখ্যা চেয়েছে ও আনুষ্ঠানিক প্রতিবাদ জানিয়েছে",
+      "sources": [
+        "https://zoombangla.com/%e0%a6%86%e0%a6%95%e0%a6%be%e0%a6%b6%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%a1%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%a8/",
+        "https://www.jugantor.com/national/1195998"
+      ]
+    },
+    {
+      "sentence": "জাতিসংঘ বলেছে, প্রতিটি দেশের উচিত অন্য দেশের আকাশসীমাকে সম্মান করা",
+      "sources": [
+        "https://rtvonline.com/international/420405"
+      ]
+    },
+    {
+      "sentence": "ভারত অভিযোগ অস্বীকার করেছে",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/my0cgqu54g"
+      ]
+    },
+    {
+      "sentence": "মুখপাত্র রণধীর জয়সওয়াল বলেছেন, ভারতের বিমানবাহিনী ও সেনাবাহিনী কোনো ড্রোন ওড়ায়নি",
+      "sources": [
+        "https://www.jugantor.com/national-others/1196130",
+        "https://www.prothomalo.com/bangladesh/my0cgqu54g"
+      ]
+    },
+    {
+      "sentence": "ঘটনা ঘটেছে সাত ও আট ডিসেম্বর",
+      "sources": [
+        "https://www.prothomalo.com/bangladesh/rpz1jfomuj",
+        "https://www.dhakapost.com/national/503855"
+      ]
+    },
+    {
+      "sentence": "যুগান্তরের খবর, বাংলাদেশ ভারতকে প্রমাণসহ তথ্য দিয়েছে",
+      "sources": [
+        "https://www.jugantor.com/national-others/1196130"
+      ]
+    },
+    {
+      "sentence": "জাতিসংঘ সংলাপের মাধ্যমে সমাধানের আহ্বান জানিয়েছে",
+      "sources": [
+        "https://www.jugantor.com/national-others/1196184"
+      ]
+    },
+    {
+      "sentence": "বাংলাদেশের আকাশসীমায় যেগুলো দেখা গেছে, সেগুলো পরিযায়ী পাখি হতে পারে",
+      "sources": [
+        "https://www.jugantor.com/national-others/1196130"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "video-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "reel:fetch": "tsx src/cli.ts fetch",
+    "reel:validate": "tsx src/cli.ts validate",
+    "reel:voice": "tsx src/cli.ts voice",
+    "reel:footage": "tsx src/cli.ts footage",
+    "reel:render": "tsx src/cli.ts render",
+    "reel:package": "tsx src/cli.ts package",
+    "reel:finish": "tsx src/cli.ts finish",
+    "reel:voice:sample": "tsx src/cli.ts voice:sample"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "dotenv": "^18.0.10",
+    "microsoft-cognitiveservices-speech-sdk": "^1.53.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@xmldom/xmldom": "^0.9.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
